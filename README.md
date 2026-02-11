@@ -53,6 +53,10 @@ idiotpeak というドメインで提供するAIモデルは
 
 ---
 
+## Live
+https://idiotpeak.vercel.app
+
+
 ## メモ
 
 これは完成品ではない。  
