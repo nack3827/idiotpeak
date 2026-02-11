@@ -1,36 +1,61 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# idiotpeak
 
-## Getting Started
+human generation model playground  
+人間生成モデルの社会実装に向けた実験場
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## なぜ作っているか
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+AIは賢くなった。  
+でも「人間とは何か」を理解しているわけじゃない。
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+idiotpeak というドメインで提供するAIモデルは  
+**人を診断するAI** でも  
+**人を管理するAI** でもない。
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+人間そのものを  
+「モデルとして理解し、再現し、対話する」  
+ための playground、神道でいえば鏡に近い存在。
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+## 目指している世界
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- 正解を出すAIではなく  
+- 人を“解像度高く見る”AI
+- 効率化のためのAIではなく  
+- **意味と文脈を扱うAI**
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+人はデータではない。  
+でも、構造を持っている。
 
-## Deploy on Vercel
+その構造を  
+壊さず・単純化しすぎず  
+扱えるモデルを作りたい。
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## このリポジトリでやること
+
+- 人間生成モデルのUI / UX実験
+- 対話・診断・解釈のプロトタイプ
+- Dify 等を用いたLLM接続
+- 「思想 → 実装 → 社会接続」の検証
+
+---
+
+## ステータス
+
+- MVP（思想 + UI）段階
+- 現在はシングルページ実験中
+- 今後、対話・生成フェーズへ拡張予定
+
+---
+
+## メモ
+
+これは完成品ではない。  
+**問いを置く場所**。
+
+レッツ、人間生成モデル。
